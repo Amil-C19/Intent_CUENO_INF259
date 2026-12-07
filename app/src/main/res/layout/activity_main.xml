@@ -16,7 +16,7 @@
     <View
         android:id="@+id/divider"
         android:layout_width="match_parent"
-        android:layout_height="6dp"
+        android:layout_height="10dp"
         android:background="#F09797"
         android:backgroundTint="#F09797"
         android:scaleY="2" />
